@@ -1,7 +1,10 @@
 body{
     background-color: #F4F8FB;
     margin: 0;
-    scroll-behavior: smooth;
+}
+
+html{
+  scroll-behavior: smooth;
 }
 
 #particles-js {
@@ -19,6 +22,10 @@ body{
 }
 
 /*==> MENU <== */
+
+section[id] {
+  scroll-margin-top: 40px;
+}
 
 nav{
   position: fixed;
